@@ -4,8 +4,6 @@
 
 \## Project Overview
 
-
-
 This project analyzes sales data using \*\*Microsoft SQL Server (SSMS) and Microsoft Excel\*\* to identify revenue trends, top-performing products, valuable customers, and key business opportunities.
 
 
@@ -15,8 +13,6 @@ The project follows a business-oriented analytics workflow: data validation, SQL
 
 
 \## Business Objectives
-
-
 
 The main objective is to turn raw sales transaction data into actionable business insights by answering the following questions:
 
@@ -98,14 +94,11 @@ The dataset contains sales transaction records with fields relating to order dat
 
 \## Project Workflow
 
-
-
 \### 1. Data Validation
 
 
 
 Performed SQL checks to examine:
-
 
 
 \- Total row count and dataset completeness
@@ -132,10 +125,7 @@ Missing optional address details were retained rather than fabricated.
 
 \### 2. SQL Business Analysis
 
-
-
 SQL queries were used to analyze:
-
 
 
 \- Overall sales KPIs
@@ -193,7 +183,6 @@ Planned dashboard components:
 \### 4. Validation
 
 
-
 The Excel dashboard will be checked against the corresponding SQL query results to verify that totals, rankings, percentages, and date aggregations are consistent.
 
 
@@ -231,7 +220,6 @@ These are preliminary findings from the SQL analysis. Revenue does not necessari
 
 
 \## Important Analytical Considerations
-
 
 
 \- The dataset spans January 6, 2003, through May 31, 2005. The year 2005 is incomplete, so full-year sales comparisons require caution.
@@ -274,10 +262,6 @@ Sales-Analysis-Project/
 
 
 
-\*This is the intended structure; include files and folders as they are created.\*
-
-
-
 \## How to Reproduce the Analysis
 
 
@@ -298,45 +282,10 @@ Sales-Analysis-Project/
 
 
 
-\## Future Improvements
-
-
-
-\- Add year-over-year and same-period sales comparisons.
-
-\- Analyze customer concentration and repeat-purchase behavior.
-
-\- Add interactive date, country, and product-line filters.
-
-\- Automate data refresh and SQL-to-Excel reporting.
-
-\- Add profit and margin analysis if reliable cost data becomes available.
-
-
-
 \## Conclusion
-
-
 
 This project demonstrates practical SQL skills, data-quality validation, business-focused sales analysis, and Excel dashboard development. It emphasizes not only generating reports, but also validating data and interpreting results with appropriate business context.
 
 
 
-\## Data Source
-
-
-
-Include the original dataset source URL and any required attribution or license details here.
-
-
-
-\---
-
-
-
-\*\*Author:\*\* Your Name  
-
-\*\*Project Type:\*\* Data Analytics Portfolio Project  
-
-\*\*Tools:\*\* Microsoft SQL Server, SSMS, Microsoft Excel
 
